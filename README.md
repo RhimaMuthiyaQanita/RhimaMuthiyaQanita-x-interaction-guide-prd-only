@@ -496,3 +496,9 @@ The application must have a consistent design, clear navigation, understandable 
 Do not implement real integration with X.
 
 The final result must be a working deployed web application, not merely a static mockup or design prototype.
+
+## 18. Live Demo
+
+The application is deployed and accessible at:
+
+https://x-interaction-guide-prd-only.vercel.app
